@@ -1,0 +1,6 @@
+{
+	"parent": "item/handheld",
+	"textures": {
+		"layer0": "withered_fragments:item/wither_skull_fragment"
+	}
+}

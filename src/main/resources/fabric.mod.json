@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "withered_fragments",
+	"version": "${version}",
+	"name": "Withered Fragments",
+	"description": "Wither skeletons that do not drop a skull may instead drop a skull fragment.",
+	"authors": [
+		"Konhaiii"
+	],
+	"contact": {
+		"homepage": "https://github.com/Konhaiii/withered_fragments",
+		"sources": "https://github.com/Konhaiii/withered_fragments",
+		"issues": "https://github.com/Konhaiii/withered_fragments/issues"
+	},
+	"license": "CC BY-NC 4.0",
+	"icon": "assets/withered_fragments/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"konhaiii.withered_fragments.WitheredFragments"
+		],
+		"client": [
+			"konhaiii.withered_fragments.client.WitheredFragmentsClient"
+		]
+	},
+	"mixins": [
+		"withered_fragments.mixins.json",
+		{
+			"config": "withered_fragments.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.6",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

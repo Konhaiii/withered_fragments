@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "withered_fragments:item/wither_skull_fragment"
+	}
+}
